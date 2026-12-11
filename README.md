@@ -13,9 +13,9 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/anggun deanoerma" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="anggun deanoerma" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/Anggun Deanoerma" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Anggun Deanoerma" height="30" width="40" /></a>
 <a href="https://instagram.com/an.gunne" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="an.gunne" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/anggun deanoerma" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="anggun deanoerma" height="30" width="40" /></a>
+<a href="https://www.youtube.com/c/Anggun Deanoerma" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="Anggun Deanoerma" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
